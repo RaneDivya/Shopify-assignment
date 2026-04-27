@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0a0a0a;
+  color: #ffffff;
+  background: radial-gradient(circle at 70% 50%, #001a12 0%, #000 60%);
+}
+
+/*LOADER*/
+.loader {
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  background: #000;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.logo-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo {
+  font-size: 60px;
+  font-weight: bold;
+  background: linear-gradient(to bottom, #333 50%, #00ff88 50%);
+  background-size: 100% 200%;
+  background-position: 0 0;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.loading-bar {
+  width: 0%;
+  height: 4px;
+  background: #00ff88;
+  margin-top: 12px;
+  border-radius: 2px;
+}
+
+/*HERO*/
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;              
+  justify-content: space-between;
+  padding: 80px;                   
+}
+
+.hero-text {
+  position:absolute;
+  font-size: 85px;
+  max-width: 50%;
+  line-height: 1.2;
+  font-weight: 600;
+  color: #00ff88;
+  top: 23%;
+  left: 10%;
+}
+
+/*SECTIONS*/
+.section {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-top: 1px solid #1a1a1a;
+  position: relative;
+  z-index: 1;
+}
+
+.content {
+  text-align: center;
+  max-width: 500px;
+}
+
+.content h2 {
+  font-size: 40px;
+  margin-bottom: 12px;
+  color: #00ff88;
+  transition: 0.3s;
+}
+
+.content p {
+  font-size: 20px;
+  color: #aaaaaa;
+  line-height: 1.6;
+}
+
+.section:hover .content h2 {
+  letter-spacing: 1px;
+}
+
+/*BOTTLE */
+.bottle {
+  position: fixed;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  width: 300px;
+  z-index: 10;
+  filter: drop-shadow(0px 20px 40px rgba(0, 255, 136, 0.25));
+  transition: all 0.3s ease;
+}
+
+.bottle:hover {
+  transform: translateY(-50%) scale(1.05);
+  filter: drop-shadow(0px 30px 60px rgba(0, 255, 136, 0.5));
+}
